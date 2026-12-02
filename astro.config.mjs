@@ -2,5 +2,5 @@
 import { defineConfig } from 'astro/config';
 
 export default defineConfig({
-  site: 'https://tthomas63.github.io',
+  site: 'https://tthomas63.dev',
 });
