@@ -150,6 +150,68 @@ h1, h2, h3, p { margin-top: 0; }
 .contact-block a span { color: var(--copper); }
 
 
+
+/* Publications */
+
+.publications-section {
+  padding-top: 78px;
+}
+
+.publication-entry {
+  display: grid;
+  grid-template-columns: 165px minmax(0, 1fr);
+  gap: 36px;
+  border-top: 1px solid var(--line);
+  padding: 30px 4px 0;
+}
+
+.publication-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: var(--soft-slate);
+  font: 500 .67rem 'IBM Plex Mono', monospace;
+  letter-spacing: .075em;
+}
+
+.publication-meta span:first-child {
+  color: var(--copper);
+  font-size: .85rem;
+}
+
+.publication-journal {
+  color: var(--copper);
+  font: 500 .68rem 'IBM Plex Mono', monospace;
+  letter-spacing: .055em;
+  margin-bottom: 14px;
+}
+
+.publication-content h3 {
+  max-width: 700px;
+  color: var(--ink);
+  font-size: clamp(1.4rem, 2.5vw, 1.95rem);
+  font-weight: 600;
+  letter-spacing: -.025em;
+  line-height: 1.3;
+  margin-bottom: 13px;
+}
+
+.publication-credit {
+  color: var(--ink);
+  font-size: .88rem;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.publication-description {
+  max-width: 650px;
+  color: var(--slate);
+  font-size: .95rem;
+  line-height: 1.75;
+  margin-bottom: 20px;
+}
+
+
 /* Project detail pages */
 
 .project-detail {
@@ -222,6 +284,17 @@ h1, h2, h3, p { margin-top: 0; }
   .project-detail-section {
     grid-template-columns: 1fr;
     gap: 12px;
+  }
+
+  .publication-entry {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .publication-meta {
+    flex-direction: row;
+    align-items: center;
+    gap: 16px;
   }
 }
 
